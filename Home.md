@@ -1,5 +1,15 @@
 [Konfigurowanie konta](#konfigurowanie-konta)
 
+
+~~~python
+from pandas import pd
+~~~
+
+
+~~~vue
+<div v-for="todo in todos"></div>
+~~~
+
 In other words, the character width of them are:
 
 &thinsp; = 1 x &nbsp;\
