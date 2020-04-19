@@ -1,5 +1,20 @@
 [Konfigurowanie konta](#konfigurowanie-konta)
 
+In other words, the character width of them are:
+
+&thinsp; = 1 x &nbsp;\
+&ensp; = 2 x &nbsp;\
+&emsp; = 2 x &ensp;
+
+
+<pre>
+'to jest kod'    No space
+ One space
+      Six spaces
+	One tab
+		Two tabs
+</pre>
+
 |code|description|
 |---|----|
 |`$ git config --global user.name "Jan Nowak"`|to jest opis|
@@ -32,20 +47,25 @@ Opcje dla danej komendy:
 ------------------------
 `$ git help <comnad>`\
 
-`$ git help config` 	pokaże info comendzie config\
-`$ git config -- help` 	-> pokaże info comendzie config
+`$ git help config` &emsp;&emsp;pokaże info comendzie config\
+`$ git config -- help` &emsp;pokaże info comendzie config\
+
 
 >one
 >>two
 
 ``Use `code` in your Markdown file.``
 
-| | Description |
-| ------:| ---------------:|
-| data   | path to data files to supply the data that will be passed into templates. |
-| engine | engine to be used for processing templates. Handlebars is the default. |
-| ext    | extension to be used for dest files. |
+| | |
+| :------| ---------------:|
+| `data`   | path to data files to supply the data that will be passed into templates. |
+| `engine` | engine to be used for processing templates. Handlebars is the default. |
+| `ext`    | extension to be used for dest files. |
 
+
+| <!-- -->    | <!-- -->    |
+|-------------|-------------|
+| Foo         | Bar         |
 
 | | | |
 |-|-|-|
