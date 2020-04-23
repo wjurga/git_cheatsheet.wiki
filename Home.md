@@ -1,4 +1,6 @@
-[Konfigurowanie konta](#konfigurowanie-konta)
+* [Konfigurowanie konta](#konfigurowanie-konta)
+* [test dwa](#to-jest-test)
+* [test trzy](#opiś---jeden)
 
 
 ~~~python
@@ -36,6 +38,9 @@ In other words, the character width of them are:
 $ git config --global user.name "Jan Nowak"
 $ git config --global user.email jannowak@example.com
 ```
+## opiś - jeden
+
+
 
 Podglądanie ustawień konta
 --------------------------
@@ -60,7 +65,7 @@ Opcje dla danej komendy:
 `$ git help config` &emsp;&emsp;pokaże info comendzie config\
 `$ git config -- help` &emsp;pokaże info comendzie config\
 
-
+## to jest test
 >one
 >>two
 
@@ -76,6 +81,8 @@ Opcje dla danej komendy:
 | <!-- -->    | <!-- -->    |
 |-------------|-------------|
 | Foo         | Bar         |
+
+## opis - jeden
 
 | | | |
 |-|-|-|
